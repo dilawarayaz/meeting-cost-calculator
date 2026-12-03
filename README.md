@@ -2,7 +2,7 @@
 
 **How much is this meeting really costing?** Watch the real cost of your meeting tick up live — per second, per minute, per person.
 
-👉 **Live demo:** https://meeting-cost-calculator.vercel.app/
+👉 **Live demo:** https://meeting-cost-calculator-ivory.vercel.app/
 
 ## What it does
 
